@@ -1,0 +1,1 @@
+# vocal-pod-3d initgit add README.mdgit commit -m first commitgit branch -M maingit remote add origin https://github.com/harshvpandey/vocal-pod-3d.gitgit push -u origin main
